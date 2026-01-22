@@ -1,13 +1,12 @@
 // === إعدادات Firebase ===
 export const firebaseConfig = {
-    apiKey: "AIzaSyCGVuftvCWX8psK9-GnMIFUbK8hYIpl36s",
-    authDomain: "sedkrar-1c800.firebaseapp.com",
-    projectId: "sedkrar-1c800",
-    storageBucket: "sedkrar-1c800.firebasestorage.app",
-    messagingSenderId: "984266925049",
-    appId: "1:984266925049:web:bfe5fd2a4e4cfd2c9c5328"
-};
-
+    apiKey: "AIzaSyCeeGLHTUeS00negMM4o2rIiOxymb915So",
+    authDomain: "jdsiksj.firebaseapp.com",
+    projectId: "jdsiksj",
+    storageBucket: "jdsiksj.firebasestorage.app",
+    messagingSenderId: "556584218260",
+    appId: "1:556584218260:web:57ae482f07a0ec0055ce81"
+  };
 // ⚠️ هام جداً: ضع هنا رابط موقع الزبائن الذي قمت برفعه
 // مثال: https://customer-app.netlify.app
 export const CUSTOMER_SITE_URL = "https://example-customer-app.com"; 
